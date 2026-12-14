@@ -1,0 +1,7 @@
+NoB,Units,Curve_Type,Hub_Inlet_Z,Hub_Inlet_R,Hub_Outlet_Z,Hub_Outlet_R,Shroud_Inlet_Z,Shroud_Inlet_R,Shroud_Outlet_Z,Shroud_Outlet_R,,,
+36,M,linear,-0.03,0.25,0.1,0.255,-0.03,0.3,0.1,0.305,,,
+,,,,,,,,,,,,,
+R_LE,R_TE,Chord,Stagger_Deg,LE_Z_Stack,LE_Theta_Stack,Beta_LE_deg,Beta_TE_deg,Thk/c_%,Max Thk/c,Fwd Fullness,Aft Fullness,TE Thk/c_%,Camber_Points
+0.25,0.255,0.04,37,0,0,45,25,8,0.3,0.891,0.685,0.4,
+0.275,0.28,0.039,35.5,0,0,50,30,8,0.3,0.891,0.685,0.4,
+0.3,0.305,0.038,34,0,0,55,35,8,0.3,0.891,0.685,0.4,0.31366224:49.748581;0.78029276:39.663741
